@@ -1,0 +1,2263 @@
+{
+  "objects": {
+    "Anchor_L": {
+      "page": "Ocean",
+      "rect": [
+        0,
+        1984,
+        80,
+        64
+      ]
+    },
+    "Anchor_R": {
+      "page": "Ocean",
+      "rect": [
+        80,
+        1984,
+        80,
+        64
+      ]
+    },
+    "Arc_L": {
+      "page": "Locks",
+      "rect": [
+        0,
+        1295,
+        166,
+        291
+      ]
+    },
+    "Arc_R": {
+      "page": "Locks",
+      "rect": [
+        1768,
+        880,
+        166,
+        295
+      ]
+    },
+    "BackCurl_L": {
+      "page": "Locks",
+      "rect": [
+        1679,
+        450,
+        227,
+        368
+      ]
+    },
+    "BackCurl_R": {
+      "page": "Locks",
+      "rect": [
+        1226,
+        450,
+        232,
+        407
+      ]
+    },
+    "BackFan_L": {
+      "page": "Locks",
+      "rect": [
+        1062,
+        880,
+        233,
+        361
+      ]
+    },
+    "BackFan_R": {
+      "page": "Locks",
+      "rect": [
+        828,
+        880,
+        234,
+        365
+      ]
+    },
+    "BootBow_LEndL": {
+      "page": "Trim",
+      "rect": [
+        1984,
+        1851,
+        56,
+        64
+      ]
+    },
+    "BootBow_LEndR": {
+      "page": "Trim",
+      "rect": [
+        1656,
+        1920,
+        56,
+        64
+      ]
+    },
+    "BootBow_LGlint": {
+      "page": "Trim",
+      "rect": [
+        1712,
+        1920,
+        56,
+        64
+      ]
+    },
+    "BootBow_LKnot": {
+      "page": "Trim",
+      "rect": [
+        1768,
+        1920,
+        56,
+        64
+      ]
+    },
+    "BootBow_LL": {
+      "page": "Trim",
+      "rect": [
+        1572,
+        1851,
+        89,
+        64
+      ]
+    },
+    "BootBow_LR": {
+      "page": "Trim",
+      "rect": [
+        1750,
+        1851,
+        89,
+        64
+      ]
+    },
+    "BootBow_LRim": {
+      "page": "Trim",
+      "rect": [
+        1824,
+        1920,
+        58,
+        64
+      ]
+    },
+    "BootBow_REndL": {
+      "page": "Trim",
+      "rect": [
+        1882,
+        1920,
+        56,
+        64
+      ]
+    },
+    "BootBow_REndR": {
+      "page": "Trim",
+      "rect": [
+        1938,
+        1920,
+        56,
+        64
+      ]
+    },
+    "BootBow_RGlint": {
+      "page": "Trim",
+      "rect": [
+        0,
+        1984,
+        56,
+        64
+      ]
+    },
+    "BootBow_RKnot": {
+      "page": "Trim",
+      "rect": [
+        56,
+        1984,
+        56,
+        64
+      ]
+    },
+    "BootBow_RL": {
+      "page": "Trim",
+      "rect": [
+        1839,
+        1851,
+        89,
+        64
+      ]
+    },
+    "BootBow_RR": {
+      "page": "Trim",
+      "rect": [
+        1661,
+        1851,
+        89,
+        64
+      ]
+    },
+    "BootBow_RRim": {
+      "page": "Trim",
+      "rect": [
+        112,
+        1984,
+        58,
+        64
+      ]
+    },
+    "BootCord_L": {
+      "page": "Trim",
+      "rect": [
+        324,
+        1851,
+        56,
+        64
+      ]
+    },
+    "BootCord_R": {
+      "page": "Trim",
+      "rect": [
+        380,
+        1851,
+        56,
+        64
+      ]
+    },
+    "BootPom_L": {
+      "page": "Trim",
+      "rect": [
+        130,
+        1920,
+        105,
+        64
+      ]
+    },
+    "BootPom_R": {
+      "page": "Trim",
+      "rect": [
+        235,
+        1920,
+        105,
+        64
+      ]
+    },
+    "BootTop_L": {
+      "page": "Trim",
+      "rect": [
+        1474,
+        0,
+        158,
+        351
+      ]
+    },
+    "BootTop_R": {
+      "page": "Trim",
+      "rect": [
+        1632,
+        0,
+        158,
+        351
+      ]
+    },
+    "Boot_L": {
+      "page": "Winter",
+      "rect": [
+        1272,
+        1424,
+        776,
+        310
+      ]
+    },
+    "Boot_R": {
+      "page": "Winter",
+      "rect": [
+        1272,
+        1734,
+        776,
+        314
+      ]
+    },
+    "Bow0EndL": {
+      "page": "Trim",
+      "rect": [
+        247,
+        1851,
+        77,
+        65
+      ]
+    },
+    "Bow0EndR": {
+      "page": "Trim",
+      "rect": [
+        1964,
+        1753,
+        77,
+        65
+      ]
+    },
+    "Bow0Knot": {
+      "page": "Trim",
+      "rect": [
+        129,
+        1851,
+        118,
+        67
+      ]
+    },
+    "Bow0L": {
+      "page": "Trim",
+      "rect": [
+        615,
+        1753,
+        162,
+        98
+      ]
+    },
+    "Bow0R": {
+      "page": "Trim",
+      "rect": [
+        777,
+        1753,
+        162,
+        98
+      ]
+    },
+    "Bow0Rim": {
+      "page": "Trim",
+      "rect": [
+        0,
+        1851,
+        129,
+        69
+      ]
+    },
+    "Bow0Wave": {
+      "page": "Trim",
+      "rect": [
+        1928,
+        1851,
+        56,
+        64
+      ]
+    },
+    "Bow1Glint": {
+      "page": "Trim",
+      "rect": [
+        170,
+        1984,
+        56,
+        64
+      ]
+    },
+    "Bow1Knot": {
+      "page": "Trim",
+      "rect": [
+        226,
+        1984,
+        64,
+        64
+      ]
+    },
+    "Bow1L": {
+      "page": "Trim",
+      "rect": [
+        1740,
+        1753,
+        112,
+        70
+      ]
+    },
+    "Bow1R": {
+      "page": "Trim",
+      "rect": [
+        1852,
+        1753,
+        112,
+        70
+      ]
+    },
+    "Bow1Rim": {
+      "page": "Trim",
+      "rect": [
+        290,
+        1984,
+        72,
+        64
+      ]
+    },
+    "Bow2EndL": {
+      "page": "Trim",
+      "rect": [
+        0,
+        1920,
+        65,
+        64
+      ]
+    },
+    "Bow2EndR": {
+      "page": "Trim",
+      "rect": [
+        65,
+        1920,
+        65,
+        64
+      ]
+    },
+    "Bow2Glint": {
+      "page": "Trim",
+      "rect": [
+        362,
+        1984,
+        56,
+        64
+      ]
+    },
+    "Bow2Knot": {
+      "page": "Trim",
+      "rect": [
+        418,
+        1984,
+        74,
+        64
+      ]
+    },
+    "Bow2L": {
+      "page": "Trim",
+      "rect": [
+        1474,
+        1753,
+        133,
+        81
+      ]
+    },
+    "Bow2R": {
+      "page": "Trim",
+      "rect": [
+        1607,
+        1753,
+        133,
+        81
+      ]
+    },
+    "Bow2Rim": {
+      "page": "Trim",
+      "rect": [
+        492,
+        1984,
+        83,
+        64
+      ]
+    },
+    "Brow_L": {
+      "page": "Face",
+      "rect": [
+        1113,
+        1142,
+        187,
+        128
+      ]
+    },
+    "Brow_R": {
+      "page": "Face",
+      "rect": [
+        1300,
+        1142,
+        187,
+        128
+      ]
+    },
+    "CascadeTurn_L": {
+      "page": "Locks",
+      "rect": [
+        0,
+        1586,
+        146,
+        249
+      ]
+    },
+    "CascadeTurn_R": {
+      "page": "Locks",
+      "rect": [
+        1903,
+        1295,
+        145,
+        253
+      ]
+    },
+    "Cascade_L": {
+      "page": "Locks",
+      "rect": [
+        1238,
+        1295,
+        163,
+        266
+      ]
+    },
+    "Cascade_R": {
+      "page": "Locks",
+      "rect": [
+        1072,
+        1295,
+        166,
+        270
+      ]
+    },
+    "Catchlight0_L": {
+      "page": "Face",
+      "rect": [
+        498,
+        1351,
+        59,
+        101
+      ]
+    },
+    "Catchlight0_R": {
+      "page": "Face",
+      "rect": [
+        557,
+        1351,
+        59,
+        101
+      ]
+    },
+    "Catchlight1_L": {
+      "page": "Face",
+      "rect": [
+        139,
+        1458,
+        59,
+        68
+      ]
+    },
+    "Catchlight1_R": {
+      "page": "Face",
+      "rect": [
+        198,
+        1458,
+        59,
+        68
+      ]
+    },
+    "Catchlight2_L": {
+      "page": "Face",
+      "rect": [
+        257,
+        1458,
+        59,
+        68
+      ]
+    },
+    "Catchlight2_R": {
+      "page": "Face",
+      "rect": [
+        316,
+        1458,
+        59,
+        68
+      ]
+    },
+    "CentreWave": {
+      "page": "Locks",
+      "rect": [
+        0,
+        0,
+        242,
+        450
+      ]
+    },
+    "CharmBead": {
+      "page": "Ocean",
+      "rect": [
+        1988,
+        1865,
+        56,
+        64
+      ]
+    },
+    "CharmCheek_L": {
+      "page": "Ocean",
+      "rect": [
+        160,
+        1984,
+        56,
+        64
+      ]
+    },
+    "CharmCheek_R": {
+      "page": "Ocean",
+      "rect": [
+        216,
+        1984,
+        56,
+        64
+      ]
+    },
+    "CharmDot": {
+      "page": "Ocean",
+      "rect": [
+        272,
+        1984,
+        56,
+        64
+      ]
+    },
+    "CharmEye_L": {
+      "page": "Ocean",
+      "rect": [
+        328,
+        1984,
+        56,
+        64
+      ]
+    },
+    "CharmEye_R": {
+      "page": "Ocean",
+      "rect": [
+        384,
+        1984,
+        56,
+        64
+      ]
+    },
+    "CharmFluke_L": {
+      "page": "Ocean",
+      "rect": [
+        1210,
+        1865,
+        56,
+        64
+      ]
+    },
+    "CharmFluke_R": {
+      "page": "Ocean",
+      "rect": [
+        1154,
+        1865,
+        56,
+        64
+      ]
+    },
+    "CharmFoam": {
+      "page": "Ocean",
+      "rect": [
+        440,
+        1984,
+        56,
+        64
+      ]
+    },
+    "CharmLoop": {
+      "page": "Ocean",
+      "rect": [
+        1946,
+        1570,
+        56,
+        83
+      ]
+    },
+    "CharmPaddle_L": {
+      "page": "Ocean",
+      "rect": [
+        496,
+        1984,
+        56,
+        64
+      ]
+    },
+    "CharmPaddle_R": {
+      "page": "Ocean",
+      "rect": [
+        552,
+        1984,
+        56,
+        64
+      ]
+    },
+    "CharmSmile": {
+      "page": "Ocean",
+      "rect": [
+        608,
+        1984,
+        56,
+        64
+      ]
+    },
+    "CharmSpray_L": {
+      "page": "Ocean",
+      "rect": [
+        1876,
+        1865,
+        56,
+        64
+      ]
+    },
+    "CharmSpray_R": {
+      "page": "Ocean",
+      "rect": [
+        1932,
+        1865,
+        56,
+        64
+      ]
+    },
+    "CharmStar_L": {
+      "page": "Ocean",
+      "rect": [
+        664,
+        1984,
+        56,
+        64
+      ]
+    },
+    "CharmStar_R": {
+      "page": "Ocean",
+      "rect": [
+        720,
+        1984,
+        56,
+        64
+      ]
+    },
+    "CharmTab": {
+      "page": "Ocean",
+      "rect": [
+        776,
+        1984,
+        56,
+        64
+      ]
+    },
+    "CheekLock_L": {
+      "page": "Locks",
+      "rect": [
+        166,
+        1295,
+        208,
+        277
+      ]
+    },
+    "CheekLock_R": {
+      "page": "Locks",
+      "rect": [
+        374,
+        1295,
+        208,
+        277
+      ]
+    },
+    "CheekMark0_L": {
+      "page": "Face",
+      "rect": [
+        1088,
+        1351,
+        59,
+        81
+      ]
+    },
+    "CheekMark0_R": {
+      "page": "Face",
+      "rect": [
+        1147,
+        1351,
+        59,
+        81
+      ]
+    },
+    "CheekMark1_L": {
+      "page": "Face",
+      "rect": [
+        1206,
+        1351,
+        59,
+        81
+      ]
+    },
+    "CheekMark1_R": {
+      "page": "Face",
+      "rect": [
+        1265,
+        1351,
+        59,
+        81
+      ]
+    },
+    "CheekMark2_L": {
+      "page": "Face",
+      "rect": [
+        1324,
+        1351,
+        59,
+        81
+      ]
+    },
+    "CheekMark2_R": {
+      "page": "Face",
+      "rect": [
+        1383,
+        1351,
+        59,
+        81
+      ]
+    },
+    "CheekVolume": {
+      "page": "Face",
+      "rect": [
+        0,
+        0,
+        1324,
+        643
+      ]
+    },
+    "CoatVolume": {
+      "page": "Winter",
+      "rect": [
+        0,
+        0,
+        2048,
+        632
+      ]
+    },
+    "Crease_L": {
+      "page": "Face",
+      "rect": [
+        734,
+        1351,
+        177,
+        82
+      ]
+    },
+    "Crease_R": {
+      "page": "Face",
+      "rect": [
+        911,
+        1351,
+        177,
+        82
+      ]
+    },
+    "CrossCurl": {
+      "page": "Locks",
+      "rect": [
+        1511,
+        880,
+        174,
+        313
+      ]
+    },
+    "Cuff_L": {
+      "page": "Trim",
+      "rect": [
+        1279,
+        0,
+        195,
+        417
+      ]
+    },
+    "Cuff_R": {
+      "page": "Trim",
+      "rect": [
+        1084,
+        0,
+        195,
+        417
+      ]
+    },
+    "Drawstring_L": {
+      "page": "Ocean",
+      "rect": [
+        1919,
+        0,
+        56,
+        132
+      ]
+    },
+    "Drawstring_R": {
+      "page": "Ocean",
+      "rect": [
+        1975,
+        0,
+        56,
+        132
+      ]
+    },
+    "FaceRibbon_L": {
+      "page": "Locks",
+      "rect": [
+        226,
+        1835,
+        71,
+        166
+      ]
+    },
+    "FaceRibbon_R": {
+      "page": "Locks",
+      "rect": [
+        297,
+        1835,
+        71,
+        166
+      ]
+    },
+    "Flipper_L": {
+      "page": "Ocean",
+      "rect": [
+        388,
+        1570,
+        295,
+        220
+      ]
+    },
+    "Flipper_R": {
+      "page": "Ocean",
+      "rect": [
+        683,
+        1570,
+        295,
+        220
+      ]
+    },
+    "FoldTassel_0": {
+      "page": "Trim",
+      "rect": [
+        436,
+        1851,
+        121,
+        64
+      ]
+    },
+    "FoldTassel_1": {
+      "page": "Trim",
+      "rect": [
+        557,
+        1851,
+        121,
+        64
+      ]
+    },
+    "FoldTassel_2": {
+      "page": "Trim",
+      "rect": [
+        678,
+        1851,
+        121,
+        64
+      ]
+    },
+    "FoldTassel_3": {
+      "page": "Trim",
+      "rect": [
+        799,
+        1851,
+        121,
+        64
+      ]
+    },
+    "Forelock": {
+      "page": "Locks",
+      "rect": [
+        1645,
+        1295,
+        258,
+        261
+      ]
+    },
+    "ForelockShort": {
+      "page": "Locks",
+      "rect": [
+        1828,
+        1586,
+        157,
+        212
+      ]
+    },
+    "HairCore": {
+      "page": "Locks",
+      "rect": [
+        934,
+        0,
+        1033,
+        431
+      ]
+    },
+    "HairMantle": {
+      "page": "Locks",
+      "rect": [
+        0,
+        880,
+        828,
+        415
+      ]
+    },
+    "Hand_L": {
+      "page": "Trim",
+      "rect": [
+        0,
+        1529,
+        202,
+        224
+      ]
+    },
+    "Hand_R": {
+      "page": "Trim",
+      "rect": [
+        202,
+        1529,
+        202,
+        224
+      ]
+    },
+    "HatFin_L": {
+      "page": "Ocean",
+      "rect": [
+        978,
+        1570,
+        193,
+        215
+      ]
+    },
+    "HatFin_R": {
+      "page": "Ocean",
+      "rect": [
+        195,
+        1570,
+        193,
+        227
+      ]
+    },
+    "Hem": {
+      "page": "Trim",
+      "rect": [
+        0,
+        0,
+        247,
+        1529
+      ]
+    },
+    "HemPom_L": {
+      "page": "Trim",
+      "rect": [
+        1284,
+        1529,
+        214,
+        102
+      ]
+    },
+    "HemPom_R": {
+      "page": "Trim",
+      "rect": [
+        1498,
+        1529,
+        214,
+        102
+      ]
+    },
+    "HemTab_L": {
+      "page": "Trim",
+      "rect": [
+        575,
+        1984,
+        59,
+        64
+      ]
+    },
+    "HemTab_R": {
+      "page": "Trim",
+      "rect": [
+        634,
+        1984,
+        59,
+        64
+      ]
+    },
+    "HoodBlush_L": {
+      "page": "Ocean",
+      "rect": [
+        1266,
+        1865,
+        129,
+        64
+      ]
+    },
+    "HoodBlush_R": {
+      "page": "Ocean",
+      "rect": [
+        1395,
+        1865,
+        129,
+        64
+      ]
+    },
+    "HoodEye_L": {
+      "page": "Ocean",
+      "rect": [
+        1524,
+        1865,
+        115,
+        64
+      ]
+    },
+    "HoodEye_R": {
+      "page": "Ocean",
+      "rect": [
+        1639,
+        1865,
+        115,
+        64
+      ]
+    },
+    "HoodFleece": {
+      "page": "Ocean",
+      "rect": [
+        0,
+        0,
+        216,
+        1570
+      ]
+    },
+    "HoodShell": {
+      "page": "Ocean",
+      "rect": [
+        216,
+        0,
+        1499,
+        674
+      ]
+    },
+    "HoodStar_L": {
+      "page": "Ocean",
+      "rect": [
+        832,
+        1984,
+        56,
+        64
+      ]
+    },
+    "HoodStar_R": {
+      "page": "Ocean",
+      "rect": [
+        888,
+        1984,
+        56,
+        64
+      ]
+    },
+    "InnerCurl_L": {
+      "page": "Locks",
+      "rect": [
+        1458,
+        450,
+        221,
+        402
+      ]
+    },
+    "InnerCurl_R": {
+      "page": "Locks",
+      "rect": [
+        1295,
+        880,
+        216,
+        350
+      ]
+    },
+    "InnerWave_L": {
+      "page": "Locks",
+      "rect": [
+        588,
+        0,
+        346,
+        433
+      ]
+    },
+    "InnerWave_R": {
+      "page": "Locks",
+      "rect": [
+        242,
+        0,
+        346,
+        438
+      ]
+    },
+    "Iris_L": {
+      "page": "Face",
+      "rect": [
+        1324,
+        0,
+        212,
+        499
+      ]
+    },
+    "Iris_R": {
+      "page": "Face",
+      "rect": [
+        634,
+        643,
+        212,
+        499
+      ]
+    },
+    "LashTip0_L": {
+      "page": "Face",
+      "rect": [
+        616,
+        1351,
+        59,
+        89
+      ]
+    },
+    "LashTip0_R": {
+      "page": "Face",
+      "rect": [
+        675,
+        1351,
+        59,
+        89
+      ]
+    },
+    "LashTip1_L": {
+      "page": "Face",
+      "rect": [
+        1442,
+        1351,
+        59,
+        78
+      ]
+    },
+    "LashTip1_R": {
+      "page": "Face",
+      "rect": [
+        0,
+        1458,
+        59,
+        78
+      ]
+    },
+    "Lash_L": {
+      "page": "Face",
+      "rect": [
+        0,
+        1142,
+        279,
+        209
+      ]
+    },
+    "Lash_R": {
+      "page": "Face",
+      "rect": [
+        279,
+        1142,
+        279,
+        209
+      ]
+    },
+    "Leg_L": {
+      "page": "Trim",
+      "rect": [
+        404,
+        1529,
+        319,
+        156
+      ]
+    },
+    "Leg_R": {
+      "page": "Trim",
+      "rect": [
+        723,
+        1529,
+        319,
+        156
+      ]
+    },
+    "Loop_L": {
+      "page": "Locks",
+      "rect": [
+        1523,
+        1295,
+        122,
+        261
+      ]
+    },
+    "Loop_R": {
+      "page": "Locks",
+      "rect": [
+        1401,
+        1295,
+        122,
+        263
+      ]
+    },
+    "LowWave_L": {
+      "page": "Locks",
+      "rect": [
+        613,
+        450,
+        336,
+        426
+      ]
+    },
+    "LowWave_R": {
+      "page": "Locks",
+      "rect": [
+        0,
+        450,
+        336,
+        430
+      ]
+    },
+    "LowerLid_L": {
+      "page": "Face",
+      "rect": [
+        846,
+        643,
+        248,
+        295
+      ]
+    },
+    "LowerLid_R": {
+      "page": "Face",
+      "rect": [
+        1094,
+        643,
+        248,
+        295
+      ]
+    },
+    "Neck": {
+      "page": "Face",
+      "rect": [
+        0,
+        1351,
+        498,
+        107
+      ]
+    },
+    "OuterCorner_L": {
+      "page": "Face",
+      "rect": [
+        1342,
+        643,
+        59,
+        174
+      ]
+    },
+    "OuterCorner_R": {
+      "page": "Face",
+      "rect": [
+        1401,
+        643,
+        59,
+        174
+      ]
+    },
+    "OuterWave_L": {
+      "page": "Locks",
+      "rect": [
+        949,
+        450,
+        277,
+        424
+      ]
+    },
+    "OuterWave_R": {
+      "page": "Locks",
+      "rect": [
+        336,
+        450,
+        277,
+        428
+      ]
+    },
+    "Part_L": {
+      "page": "Locks",
+      "rect": [
+        1602,
+        1586,
+        226,
+        213
+      ]
+    },
+    "Part_R": {
+      "page": "Locks",
+      "rect": [
+        0,
+        1835,
+        226,
+        213
+      ]
+    },
+    "Placket": {
+      "page": "Trim",
+      "rect": [
+        958,
+        0,
+        126,
+        445
+      ]
+    },
+    "Pom0L": {
+      "page": "Trim",
+      "rect": [
+        1712,
+        1529,
+        205,
+        98
+      ]
+    },
+    "Pom0R": {
+      "page": "Trim",
+      "rect": [
+        0,
+        1753,
+        205,
+        98
+      ]
+    },
+    "Pom2L": {
+      "page": "Trim",
+      "rect": [
+        205,
+        1753,
+        205,
+        98
+      ]
+    },
+    "Pom2R": {
+      "page": "Trim",
+      "rect": [
+        410,
+        1753,
+        205,
+        98
+      ]
+    },
+    "Pupil_L": {
+      "page": "Face",
+      "rect": [
+        1460,
+        643,
+        59,
+        141
+      ]
+    },
+    "Pupil_R": {
+      "page": "Face",
+      "rect": [
+        1054,
+        1142,
+        59,
+        141
+      ]
+    },
+    "RestingFlukeHigh": {
+      "page": "Ocean",
+      "rect": [
+        1354,
+        1570,
+        148,
+        149
+      ]
+    },
+    "RestingFlukeLow": {
+      "page": "Ocean",
+      "rect": [
+        1800,
+        1570,
+        146,
+        126
+      ]
+    },
+    "RestingStem": {
+      "page": "Ocean",
+      "rect": [
+        0,
+        1570,
+        195,
+        295
+      ]
+    },
+    "Ribbon0L": {
+      "page": "Trim",
+      "rect": [
+        1962,
+        0,
+        56,
+        103
+      ]
+    },
+    "Ribbon0R": {
+      "page": "Trim",
+      "rect": [
+        1228,
+        1529,
+        56,
+        103
+      ]
+    },
+    "Ribbon2L": {
+      "page": "Trim",
+      "rect": [
+        1973,
+        1529,
+        56,
+        88
+      ]
+    },
+    "Ribbon2R": {
+      "page": "Trim",
+      "rect": [
+        1917,
+        1529,
+        56,
+        88
+      ]
+    },
+    "RibbonWave_L": {
+      "page": "Locks",
+      "rect": [
+        1516,
+        1586,
+        86,
+        213
+      ]
+    },
+    "RibbonWave_R": {
+      "page": "Locks",
+      "rect": [
+        1934,
+        880,
+        101,
+        228
+      ]
+    },
+    "RisingFlukeLong": {
+      "page": "Ocean",
+      "rect": [
+        1502,
+        1570,
+        163,
+        143
+      ]
+    },
+    "RisingFlukeShort": {
+      "page": "Ocean",
+      "rect": [
+        1665,
+        1570,
+        135,
+        138
+      ]
+    },
+    "RisingStem": {
+      "page": "Ocean",
+      "rect": [
+        1715,
+        0,
+        204,
+        436
+      ]
+    },
+    "ScarfCurl_L": {
+      "page": "Locks",
+      "rect": [
+        146,
+        1586,
+        207,
+        241
+      ]
+    },
+    "ScarfCurl_R": {
+      "page": "Locks",
+      "rect": [
+        353,
+        1586,
+        207,
+        241
+      ]
+    },
+    "ScarfFold": {
+      "page": "Trim",
+      "rect": [
+        1042,
+        1529,
+        186,
+        133
+      ]
+    },
+    "ScarfLong": {
+      "page": "Winter",
+      "rect": [
+        0,
+        1424,
+        496,
+        624
+      ]
+    },
+    "ScarfLower": {
+      "page": "Trim",
+      "rect": [
+        386,
+        0,
+        245,
+        795
+      ]
+    },
+    "ScarfSelvage": {
+      "page": "Trim",
+      "rect": [
+        1902,
+        0,
+        60,
+        173
+      ]
+    },
+    "ScarfTassel_0": {
+      "page": "Trim",
+      "rect": [
+        1367,
+        1753,
+        107,
+        83
+      ]
+    },
+    "ScarfTassel_1": {
+      "page": "Trim",
+      "rect": [
+        1260,
+        1753,
+        107,
+        83
+      ]
+    },
+    "ScarfTassel_2": {
+      "page": "Trim",
+      "rect": [
+        1153,
+        1753,
+        107,
+        83
+      ]
+    },
+    "ScarfTassel_3": {
+      "page": "Trim",
+      "rect": [
+        1046,
+        1753,
+        107,
+        83
+      ]
+    },
+    "ScarfTassel_4": {
+      "page": "Trim",
+      "rect": [
+        939,
+        1753,
+        107,
+        84
+      ]
+    },
+    "ScarfTip_L": {
+      "page": "Locks",
+      "rect": [
+        443,
+        1835,
+        75,
+        161
+      ]
+    },
+    "ScarfTip_R": {
+      "page": "Locks",
+      "rect": [
+        368,
+        1835,
+        75,
+        161
+      ]
+    },
+    "ScarfUpper": {
+      "page": "Trim",
+      "rect": [
+        631,
+        0,
+        216,
+        751
+      ]
+    },
+    "Sclera_L": {
+      "page": "Face",
+      "rect": [
+        0,
+        643,
+        317,
+        499
+      ]
+    },
+    "Sclera_R": {
+      "page": "Face",
+      "rect": [
+        317,
+        643,
+        317,
+        499
+      ]
+    },
+    "SideWisp_L": {
+      "page": "Locks",
+      "rect": [
+        969,
+        1586,
+        209,
+        216
+      ]
+    },
+    "SideWisp_R": {
+      "page": "Locks",
+      "rect": [
+        1178,
+        1586,
+        209,
+        216
+      ]
+    },
+    "SkirtFleece": {
+      "page": "Trim",
+      "rect": [
+        247,
+        0,
+        139,
+        1323
+      ]
+    },
+    "Sleeve_L": {
+      "page": "Winter",
+      "rect": [
+        496,
+        1424,
+        776,
+        310
+      ]
+    },
+    "Sleeve_R": {
+      "page": "Winter",
+      "rect": [
+        496,
+        1734,
+        776,
+        314
+      ]
+    },
+    "Slip_L": {
+      "page": "Locks",
+      "rect": [
+        1387,
+        1586,
+        129,
+        214
+      ]
+    },
+    "Slip_R": {
+      "page": "Locks",
+      "rect": [
+        840,
+        1586,
+        129,
+        217
+      ]
+    },
+    "Smile": {
+      "page": "Face",
+      "rect": [
+        59,
+        1458,
+        80,
+        70
+      ]
+    },
+    "Snowball_L": {
+      "page": "Ocean",
+      "rect": [
+        372,
+        1865,
+        221,
+        110
+      ]
+    },
+    "Snowball_R": {
+      "page": "Ocean",
+      "rect": [
+        593,
+        1865,
+        221,
+        110
+      ]
+    },
+    "SockBow_LGlint": {
+      "page": "Trim",
+      "rect": [
+        693,
+        1984,
+        56,
+        64
+      ]
+    },
+    "SockBow_LKnot": {
+      "page": "Trim",
+      "rect": [
+        749,
+        1984,
+        56,
+        64
+      ]
+    },
+    "SockBow_LL": {
+      "page": "Trim",
+      "rect": [
+        805,
+        1984,
+        56,
+        64
+      ]
+    },
+    "SockBow_LR": {
+      "page": "Trim",
+      "rect": [
+        861,
+        1984,
+        56,
+        64
+      ]
+    },
+    "SockBow_LRim": {
+      "page": "Trim",
+      "rect": [
+        917,
+        1984,
+        56,
+        64
+      ]
+    },
+    "SockBow_RGlint": {
+      "page": "Trim",
+      "rect": [
+        973,
+        1984,
+        56,
+        64
+      ]
+    },
+    "SockBow_RKnot": {
+      "page": "Trim",
+      "rect": [
+        1029,
+        1984,
+        56,
+        64
+      ]
+    },
+    "SockBow_RL": {
+      "page": "Trim",
+      "rect": [
+        1085,
+        1984,
+        56,
+        64
+      ]
+    },
+    "SockBow_RR": {
+      "page": "Trim",
+      "rect": [
+        1141,
+        1984,
+        56,
+        64
+      ]
+    },
+    "SockBow_RRim": {
+      "page": "Trim",
+      "rect": [
+        1197,
+        1984,
+        56,
+        64
+      ]
+    },
+    "SockRib_L": {
+      "page": "Trim",
+      "rect": [
+        1790,
+        0,
+        56,
+        314
+      ]
+    },
+    "SockRib_R": {
+      "page": "Trim",
+      "rect": [
+        1846,
+        0,
+        56,
+        314
+      ]
+    },
+    "Sock_L": {
+      "page": "Trim",
+      "rect": [
+        920,
+        1851,
+        326,
+        64
+      ]
+    },
+    "Sock_R": {
+      "page": "Trim",
+      "rect": [
+        1246,
+        1851,
+        326,
+        64
+      ]
+    },
+    "Sole_L": {
+      "page": "Trim",
+      "rect": [
+        632,
+        1920,
+        512,
+        64
+      ]
+    },
+    "Sole_R": {
+      "page": "Trim",
+      "rect": [
+        1144,
+        1920,
+        512,
+        64
+      ]
+    },
+    "SpoutGleam": {
+      "page": "Ocean",
+      "rect": [
+        944,
+        1984,
+        56,
+        64
+      ]
+    },
+    "SpoutLow": {
+      "page": "Ocean",
+      "rect": [
+        0,
+        1865,
+        137,
+        119
+      ]
+    },
+    "SpoutTall": {
+      "page": "Ocean",
+      "rect": [
+        1171,
+        1570,
+        183,
+        157
+      ]
+    },
+    "SprayGleam": {
+      "page": "Ocean",
+      "rect": [
+        1000,
+        1984,
+        56,
+        64
+      ]
+    },
+    "Sprig_L": {
+      "page": "Locks",
+      "rect": [
+        1967,
+        0,
+        70,
+        255
+      ]
+    },
+    "Sprig_R": {
+      "page": "Locks",
+      "rect": [
+        1685,
+        880,
+        83,
+        304
+      ]
+    },
+    "StringBow_La": {
+      "page": "Ocean",
+      "rect": [
+        814,
+        1865,
+        85,
+        64
+      ]
+    },
+    "StringBow_Lb": {
+      "page": "Ocean",
+      "rect": [
+        899,
+        1865,
+        85,
+        64
+      ]
+    },
+    "StringBow_Ra": {
+      "page": "Ocean",
+      "rect": [
+        984,
+        1865,
+        85,
+        64
+      ]
+    },
+    "StringBow_Rb": {
+      "page": "Ocean",
+      "rect": [
+        1069,
+        1865,
+        85,
+        64
+      ]
+    },
+    "StringKnot_L": {
+      "page": "Ocean",
+      "rect": [
+        1815,
+        1865,
+        61,
+        64
+      ]
+    },
+    "StringKnot_R": {
+      "page": "Ocean",
+      "rect": [
+        1754,
+        1865,
+        61,
+        64
+      ]
+    },
+    "Temple_L": {
+      "page": "Locks",
+      "rect": [
+        827,
+        1295,
+        245,
+        271
+      ]
+    },
+    "Temple_R": {
+      "page": "Locks",
+      "rect": [
+        582,
+        1295,
+        245,
+        271
+      ]
+    },
+    "Tide_L": {
+      "page": "Locks",
+      "rect": [
+        700,
+        1586,
+        140,
+        218
+      ]
+    },
+    "Tide_R": {
+      "page": "Locks",
+      "rect": [
+        560,
+        1586,
+        140,
+        218
+      ]
+    },
+    "UnderCurl": {
+      "page": "Locks",
+      "rect": [
+        1906,
+        450,
+        111,
+        326
+      ]
+    },
+    "UnderSkirt": {
+      "page": "Winter",
+      "rect": [
+        0,
+        632,
+        2048,
+        792
+      ]
+    },
+    "UpperLid_L": {
+      "page": "Face",
+      "rect": [
+        558,
+        1142,
+        248,
+        179
+      ]
+    },
+    "UpperLid_R": {
+      "page": "Face",
+      "rect": [
+        806,
+        1142,
+        248,
+        179
+      ]
+    },
+    "Waistband": {
+      "page": "Trim",
+      "rect": [
+        847,
+        0,
+        111,
+        658
+      ]
+    },
+    "WhaleCharm": {
+      "page": "Ocean",
+      "rect": [
+        137,
+        1865,
+        235,
+        112
+      ]
+    },
+    "Wrist_LEndL": {
+      "page": "Trim",
+      "rect": [
+        1253,
+        1984,
+        56,
+        64
+      ]
+    },
+    "Wrist_LEndR": {
+      "page": "Trim",
+      "rect": [
+        1309,
+        1984,
+        56,
+        64
+      ]
+    },
+    "Wrist_LGlint": {
+      "page": "Trim",
+      "rect": [
+        1365,
+        1984,
+        56,
+        64
+      ]
+    },
+    "Wrist_LKnot": {
+      "page": "Trim",
+      "rect": [
+        1421,
+        1984,
+        56,
+        64
+      ]
+    },
+    "Wrist_LL": {
+      "page": "Trim",
+      "rect": [
+        486,
+        1920,
+        73,
+        64
+      ]
+    },
+    "Wrist_LR": {
+      "page": "Trim",
+      "rect": [
+        340,
+        1920,
+        73,
+        64
+      ]
+    },
+    "Wrist_LRim": {
+      "page": "Trim",
+      "rect": [
+        1477,
+        1984,
+        56,
+        64
+      ]
+    },
+    "Wrist_REndL": {
+      "page": "Trim",
+      "rect": [
+        1533,
+        1984,
+        56,
+        64
+      ]
+    },
+    "Wrist_REndR": {
+      "page": "Trim",
+      "rect": [
+        1589,
+        1984,
+        56,
+        64
+      ]
+    },
+    "Wrist_RGlint": {
+      "page": "Trim",
+      "rect": [
+        1645,
+        1984,
+        56,
+        64
+      ]
+    },
+    "Wrist_RKnot": {
+      "page": "Trim",
+      "rect": [
+        1701,
+        1984,
+        56,
+        64
+      ]
+    },
+    "Wrist_RL": {
+      "page": "Trim",
+      "rect": [
+        413,
+        1920,
+        73,
+        64
+      ]
+    },
+    "Wrist_RR": {
+      "page": "Trim",
+      "rect": [
+        559,
+        1920,
+        73,
+        64
+      ]
+    },
+    "Wrist_RRim": {
+      "page": "Trim",
+      "rect": [
+        1757,
+        1984,
+        56,
+        64
+      ]
+    }
+  },
+  "origin": "top-left",
+  "padding": 8,
+  "size": {
+    "Face": 1536,
+    "Locks": 2048,
+    "Ocean": 2048,
+    "Trim": 2048,
+    "Winter": 2048
+  }
+}

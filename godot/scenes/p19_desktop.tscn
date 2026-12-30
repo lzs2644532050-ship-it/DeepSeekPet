@@ -1,0 +1,44 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://assets/P15_rig.glb" id="1_atlas"]
+[ext_resource type="Script" path="res://scripts/p19_desktop.gd" id="2_preview"]
+
+[sub_resource type="Environment" id="EnvP7"]
+background_mode = 1
+background_color = Color(0, 0, 0, 0)
+ambient_light_source = 2
+ambient_light_color = Color(0.94, 0.96, 1, 1)
+ambient_light_energy = 0.34
+tonemap_mode = 3
+tonemap_exposure = 0.85
+tonemap_white = 4.0
+
+[node name="DeepSeekPet" type="Node3D"]
+script = ExtResource("2_preview")
+outline_width = 1.1
+
+[node name="Environment" type="WorldEnvironment" parent="."]
+environment = SubResource("EnvP7")
+
+[node name="Camera" type="Camera3D" parent="."]
+projection = 1
+size = 4.0
+position = Vector3(0, 0, 9)
+near = 0.1
+far = 24.0
+current = true
+
+[node name="Key" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-38, -39, 0)
+light_energy = 0.65
+light_angular_distance = 12.0
+shadow_opacity = 0.61
+shadow_enabled = true
+shadow_bias = 0.03
+shadow_normal_bias = 1.1
+shadow_blur = 2.2
+directional_shadow_max_distance = 14.0
+
+[node name="Pivot" type="Node3D" parent="."]
+[node name="Character" parent="Pivot" instance=ExtResource("1_atlas")]
+position = Vector3(0, -1.5625, 0)
